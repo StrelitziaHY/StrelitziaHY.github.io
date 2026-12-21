@@ -1,23 +1,54 @@
-"Gravitational-wave tomography of the Moon: Constraining lunar structure with calibrated gravitational waves", in LGWA Meeting 2026 ( https://indico.gssi.it/event/955/ ), September 2026
+### Invited Talks
 
-"Gravitational-wave tomography of the Moon: Constraining lunar structure with calibrated gravitational waves", in The 2nd Sino-Europe Workshop on Lunar Gravitational Wave Detection ( https://indico.itp.ac.cn/event/423/ ), July 2026
+<div class="talk-list">
+    <article class="talk-item">
+        <h3>Lunar Gravitational-Wave Detection: The Next Frontier Bridging the Gap</h3>
+        <p class="talk-event"><a href="https://aletorreso.wixsite.com/atogw/gwnext2026" target="_blank" rel="noopener noreferrer">GWnext 2026</a></p>
+        <p class="talk-meta"><time datetime="2026-03">March 2026</time> · Beijing, China</p>
+    </article>
+    <article class="talk-item">
+        <h3>Progress in Lunar Seismic GW Detection: Theory and Simulation</h3>
+        <p class="talk-event"><a href="https://bimsa.net/activity/GraWavAst/" target="_blank" rel="noopener noreferrer">BIMSA Workshop on Gravitational Wave Astronomy</a></p>
+        <p class="talk-meta"><time datetime="2025-04">April 2025</time> · Beijing, China</p>
+    </article>
+</div>
 
-"Seismic background mitigation with the Lunar Gravitational-wave Antenna", in GRAvitational-waves Science&technology Symposium (GRASS) 2026 ( https://agenda.infn.it/event/50093/ ), June 2026
+### Contributed Talks
 
-"Lunar Gravitational-Wave Detection: The Next Frontier Bridging the Gap" (Invited), in GWnext 2026 ( https://aletorreso.wixsite.com/atogw/gwnext2026 ), March 2026
-
-"Progress in Lunar seismic GW detection: theory and simulation", in 第十五届京广厦天体物理研讨会 ( https://physics.gxu.edu.cn/info/1012/2558.htm ), July 2025
-
-"Progress in Lunar seismic GW detection: theory and simulation" (Invited), in BIMSA Workshop on Gravitational Wave Astronomy ( https://bimsa.net/activity/GraWavAst/ ), April 2025
-
-"Constraining the stochastic gravitational wave background using the future lunar seismometers", in the Continuous Gravitational Waves School at KIAA ( https://garvinyim.wixsite.com/home/cw-school-at-kiaa ), July 2024
-
-"Toward a consistent calculation of the lunar response to gravitational waves", in the 1st Sino-European Workshop on Lunar-Based Gravitational Waves Detection ( https://swlgwd2024.scimeeting.cn/en/web/index/22418 ), April 2024
-
-"Calculating the gravitational waves emitted from high-speed sources", in the 15th Edoardo Amaldi Conference on Gravitational Waves ( https://amaldi15.org/#programming ), July 2023
-
-
-
-  
-
-
+<div class="talk-list">
+    <article class="talk-item">
+        <h3>Gravitational-Wave Tomography of the Moon: Constraining Lunar Structure with Calibrated Gravitational Waves</h3>
+        <p class="talk-event"><a href="https://indico.gssi.it/event/955/" target="_blank" rel="noopener noreferrer">LGWA Meeting 2026</a></p>
+        <p class="talk-meta"><time datetime="2026-09">September 2026</time> · Liège, Belgium</p>
+    </article>
+    <article class="talk-item">
+        <h3>Gravitational-Wave Tomography of the Moon: Constraining Lunar Structure with Calibrated Gravitational Waves</h3>
+        <p class="talk-event"><a href="https://indico.itp.ac.cn/event/423/" target="_blank" rel="noopener noreferrer">2nd Sino-Europe Workshop on Lunar Gravitational Wave Detection</a></p>
+        <p class="talk-meta"><time datetime="2026-07">July 2026</time> · Dunhuang, China</p>
+    </article>
+    <article class="talk-item">
+        <h3>Seismic Background Mitigation with the Lunar Gravitational-wave Antenna</h3>
+        <p class="talk-event"><a href="https://agenda.infn.it/event/50093/" target="_blank" rel="noopener noreferrer">GRAvitational-waves Science &amp; Technology Symposium (GRASS) 2026</a></p>
+        <p class="talk-meta"><time datetime="2026-06">June 2026</time> · Padova, Italy</p>
+    </article>
+    <article class="talk-item">
+        <h3>Progress in Lunar Seismic GW Detection: Theory and Simulation</h3>
+        <p class="talk-event"><a href="https://physics.gxu.edu.cn/info/1012/2558.htm" target="_blank" rel="noopener noreferrer">15th Beijing–Guangzhou–Xiamen Astrophysics Workshop</a></p>
+        <p class="talk-meta"><time datetime="2025-07">July 2025</time> · Nanning, China</p>
+    </article>
+    <article class="talk-item">
+        <h3>Constraining the Stochastic Gravitational Wave Background Using Future Lunar Seismometers</h3>
+        <p class="talk-event"><a href="https://garvinyim.wixsite.com/home/cw-school-at-kiaa" target="_blank" rel="noopener noreferrer">Continuous Gravitational Waves School at KIAA</a></p>
+        <p class="talk-meta"><time datetime="2024-07">July 2024</time> · Beijing, China</p>
+    </article>
+    <article class="talk-item">
+        <h3>Toward a Consistent Calculation of the Lunar Response to Gravitational Waves</h3>
+        <p class="talk-event"><a href="https://swlgwd2024.scimeeting.cn/en/web/index/22418" target="_blank" rel="noopener noreferrer">1st Sino-European Workshop on Lunar-Based Gravitational Waves Detection</a></p>
+        <p class="talk-meta"><time datetime="2024-04">April 2024</time> · Beijing, China</p>
+    </article>
+    <article class="talk-item">
+        <h3>Calculating the Gravitational Waves Emitted from High-Speed Sources</h3>
+        <p class="talk-event"><a href="https://amaldi15.org/#programming" target="_blank" rel="noopener noreferrer">15th Edoardo Amaldi Conference on Gravitational Waves</a></p>
+        <p class="talk-meta"><time datetime="2023-07">July 2023</time> · Online</p>
+    </article>
+</div>

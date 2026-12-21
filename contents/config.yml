@@ -1,6 +1,9 @@
-
-title: Han Yan's Homepage
+# Site-wide text. HTML is supported in values.
+title: Han Yan | Astrophysics
 page-top-title: Han Yan
-top-section-bg-text: Gravitational Waves Across the Universe
-home-subtitle: Han Yan&ensp;|&ensp;严涵
-copyright-text: '&copy; Han Yan 2024-2026. All Rights Reserved.'
+hero-name: 'Han Yan <span class="name-zh">严涵</span>'
+hero-role: Ph.D. Candidate in Astrophysics
+hero-affiliation: Department of Astronomy & KIAA, Peking University
+hero-summary: Lunar gravitational-wave detection, source dynamics, and planetary geophysics.
+home-subtitle: ABOUT
+copyright-text: '&copy; Han Yan 2024–2026. All rights reserved.'

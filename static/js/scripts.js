@@ -1,65 +1,71 @@
+const contentDir = 'contents/';
+const configFile = 'config.yml';
+const sectionNames = ['home', 'research', 'publications', 'talks'];
 
+function checkResponse(response) {
+    if (!response.ok) {
+        throw new Error(`${response.status} ${response.statusText}: ${response.url}`);
+    }
+    return response;
+}
 
-const content_dir = 'contents/'
-const config_file = 'config.yml'
-const section_names = ['home', 'publications', 'talks']
-
-
-window.addEventListener('DOMContentLoaded', event => {
-
-    // Activate Bootstrap scrollspy on the main nav element
+window.addEventListener('DOMContentLoaded', () => {
     const mainNav = document.body.querySelector('#mainNav');
     if (mainNav) {
         new bootstrap.ScrollSpy(document.body, {
             target: '#mainNav',
-            offset: 74,
+            offset: 80
         });
-    };
+    }
 
-    // Collapse responsive navbar when toggler is visible
+    // Close the mobile menu after following a navigation link.
     const navbarToggler = document.body.querySelector('.navbar-toggler');
-    const responsiveNavItems = [].slice.call(
-        document.querySelectorAll('#navbarResponsive .nav-link')
-    );
-    responsiveNavItems.map(function (responsiveNavItem) {
-        responsiveNavItem.addEventListener('click', () => {
-            if (window.getComputedStyle(navbarToggler).display !== 'none') {
+    const responsiveNavItems = document.querySelectorAll('#navbarResponsive .nav-link');
+    responsiveNavItems.forEach(item => {
+        item.addEventListener('click', () => {
+            const menuIsVisible = document.body.querySelector('#navbarResponsive.show');
+            if (menuIsVisible && window.getComputedStyle(navbarToggler).display !== 'none') {
                 navbarToggler.click();
             }
         });
     });
 
-
-    // Yaml
-    fetch(content_dir + config_file)
+    // Site-wide text is kept in one YAML file.
+    fetch(contentDir + configFile)
+        .then(checkResponse)
         .then(response => response.text())
         .then(text => {
-            const yml = jsyaml.load(text);
-            Object.keys(yml).forEach(key => {
-                try {
-                    document.getElementById(key).innerHTML = yml[key];
-                } catch {
-                    console.log("Unknown id and value: " + key + "," + yml[key].toString())
+            const config = jsyaml.load(text);
+            Object.entries(config).forEach(([id, value]) => {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.innerHTML = value;
                 }
-
-            })
+            });
         })
-        .catch(error => console.log(error));
+        .catch(error => console.error('Unable to load site configuration:', error));
 
-
-    // Marked
-    marked.use({ mangle: false, headerIds: false })
-    section_names.forEach((name, idx) => {
-        fetch(content_dir + name + '.md')
+    // Each section has one matching, human-editable Markdown file.
+    marked.use({ mangle: false, headerIds: false });
+    const contentLoads = sectionNames.map(name => {
+        return fetch(`${contentDir}${name}.md`)
+            .then(checkResponse)
             .then(response => response.text())
             .then(markdown => {
-                const html = marked.parse(markdown);
-                document.getElementById(name + '-md').innerHTML = html;
-            }).then(() => {
-                // MathJax
-                MathJax.typeset();
+                const target = document.getElementById(`${name}-md`);
+                target.innerHTML = marked.parse(markdown);
             })
-            .catch(error => console.log(error));
-    })
+            .catch(error => {
+                console.error(`Unable to load ${name}:`, error);
+                document.getElementById(`${name}-md`).innerHTML =
+                    '<p class="content-error">This section could not be loaded. Please refresh the page or try again later.</p>';
+            });
+    });
 
-}); 
+    Promise.all(contentLoads).then(() => {
+        const scrollSpy = bootstrap.ScrollSpy.getInstance(document.body);
+        if (scrollSpy) {
+            scrollSpy.refresh();
+        }
+    });
+});
