@@ -31,7 +31,7 @@ window.addEventListener('DOMContentLoaded', () => {
     });
 
     // Site-wide text is kept in one YAML file.
-    fetch(contentDir + configFile)
+    fetch(contentDir + configFile, { cache: 'no-store' })
         .then(checkResponse)
         .then(response => response.text())
         .then(text => {
@@ -48,7 +48,7 @@ window.addEventListener('DOMContentLoaded', () => {
     // Each section has one matching, human-editable Markdown file.
     marked.use({ mangle: false, headerIds: false });
     const contentLoads = sectionNames.map(name => {
-        return fetch(`${contentDir}${name}.md`)
+        return fetch(`${contentDir}${name}.md`, { cache: 'no-store' })
             .then(checkResponse)
             .then(response => response.text())
             .then(markdown => {
