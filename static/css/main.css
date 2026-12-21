@@ -420,10 +420,12 @@ button:focus-visible {
 }
 
 .publication-image {
+    display: block;
     width: 100%;
+    max-width: 40rem;
     height: auto;
-    margin-bottom: 1rem;
-    border: 1px solid var(--line);
+    margin: 0 auto 1.25rem;
+    border: 1px solid #aeb9c8;
     border-radius: 0.4rem;
 }
 
