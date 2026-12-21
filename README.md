@@ -2,7 +2,7 @@
 
 A static academic website hosted with GitHub Pages. The project uses Bootstrap, Marked, and js-yaml; no build step is required.
 
-The original structure follows the template at <https://github.com/senli1073/senli1073.github.io>.
+The original structure follows the template at <https://github.com/senli1073/academic-homepage-template>.
 
 ## File guide
 
