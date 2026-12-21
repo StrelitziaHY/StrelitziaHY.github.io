@@ -2,11 +2,11 @@
 
 <div class="publication-list">
     <article class="publication-item" id="pub-lunar-tomography">
-        <img class="publication-image" src="static/assets/img/tomography.jpg" alt="GW tomography">
         <div class="publication-badges">
             <span class="badge-label">REPRESENTATIVE WORK</span>
             <span class="badge-label">FIRST AUTHOR</span>
         </div>
+        <img class="publication-image" src="static/assets/img/tomography.jpg" alt="GW tomography">
         <h3><a href="https://doi.org/10.1103/3tcp-hqf9" target="_blank" rel="noopener noreferrer">Gravitational-Wave Tomography of the Moon: Constraining Lunar Structure with Calibrated Gravitational Waves</a></h3>
         <p class="publication-authors"><strong>Han Yan</strong> and Jan Harms</p>
         <p class="publication-venue">Physical Review Letters 137, 021409 (2026)</p>
@@ -22,6 +22,7 @@
             <span class="badge-label">EDITORS’ SUGGESTION</span>
             <span class="badge-label">COVER ARTICLE</span>
         </div>
+        <img class="publication-image" src="static/assets/img/crustal_amp.png" alt="Crustal amplification">
         <h3><a href="https://doi.org/10.1103/d9jf-gxk5" target="_blank" rel="noopener noreferrer">Thick Lunar Crust Amplifies Deci-Hertz Gravitational-Wave Signals</a></h3>
         <p class="publication-authors">Lei Zhang<sup>†</sup>, <strong>Han Yan</strong><sup>†</sup>, Xian Chen, and Jinhai Zhang</p>
         <p class="publication-venue">Physical Review Letters 137, 021408 (2026)</p>
