@@ -2,6 +2,7 @@
 
 <div class="publication-list">
     <article class="publication-item" id="pub-lunar-tomography">
+        <img class="publication-image" src="static/assets/img/publications/tomography.jpg" alt="GW tomography">
         <div class="publication-badges">
             <span class="badge-label">REPRESENTATIVE WORK</span>
             <span class="badge-label">FIRST AUTHOR</span>
@@ -14,7 +15,7 @@
             <a href="https://doi.org/10.1103/3tcp-hqf9" target="_blank" rel="noopener noreferrer">DOI</a>
             <a href="https://arxiv.org/abs/2605.13960" target="_blank" rel="noopener noreferrer">arXiv</a>
         </p>
-        <img class="publication-image" src="static/assets/img/publications/tomography.jpg" alt="Descriptive figure caption">
+        
 
     </article>
     <article class="publication-item">
