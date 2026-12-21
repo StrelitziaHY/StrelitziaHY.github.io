@@ -15,8 +15,6 @@
             <a href="https://doi.org/10.1103/3tcp-hqf9" target="_blank" rel="noopener noreferrer">DOI</a>
             <a href="https://arxiv.org/abs/2605.13960" target="_blank" rel="noopener noreferrer">arXiv</a>
         </p>
-        
-
     </article>
     <article class="publication-item">
         <div class="publication-badges">
