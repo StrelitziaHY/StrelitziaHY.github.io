@@ -67,5 +67,13 @@ window.addEventListener('DOMContentLoaded', () => {
         if (scrollSpy) {
             scrollSpy.refresh();
         }
+
+        // Dynamic sections need a second pass for direct links to their anchors.
+        if (window.location.hash) {
+            const hashTarget = document.getElementById(window.location.hash.slice(1));
+            if (hashTarget) {
+                setTimeout(() => hashTarget.scrollIntoView({ block: 'start' }), 100);
+            }
+        }
     });
 });
