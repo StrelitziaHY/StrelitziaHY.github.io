@@ -14,9 +14,8 @@
             <a href="https://doi.org/10.1103/3tcp-hqf9" target="_blank" rel="noopener noreferrer">DOI</a>
             <a href="https://arxiv.org/abs/2605.13960" target="_blank" rel="noopener noreferrer">arXiv</a>
         </p>
-        <!-- Optional figure: place an image in static/assets/img/publications/ and add:
         <img class="publication-image" src="static/assets/img/publications/tomography.jpg" alt="Descriptive figure caption">
-        -->
+
     </article>
     <article class="publication-item">
         <div class="publication-badges">
