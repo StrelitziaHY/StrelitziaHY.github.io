@@ -17,7 +17,7 @@
     <meta property="og:image:alt" content="Peking University campus" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <title id="title">Han Yan | Astrophysics</title>
+    <title id="title"></title>
     <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -28,6 +28,7 @@
     <link rel="stylesheet" href="static/css/styles.css" />
     <link rel="stylesheet" href="static/css/main.css?v=20261221-reading" />
 
+    <!-- Static metadata remains here so search and sharing crawlers do not need JavaScript. -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -61,56 +62,34 @@
 
     <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav" aria-label="Main navigation">
         <div class="container px-4 px-lg-5">
-            <a id="page-top-title" class="navbar-brand fw-bold" href="#page-top">Han Yan</a>
+            <a id="page-top-title" class="navbar-brand fw-bold" href="#page-top"></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
                 aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
                 MENU <i class="bi bi-list" aria-hidden="true"></i>
             </button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto my-3 my-lg-0">
-                    <li class="nav-item"><a class="nav-link" href="#page-top">HOME</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#research">RESEARCH</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#publications">PUBLICATIONS</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#talks">TALKS</a></li>
-                    <li class="nav-item">
-                        <a class="nav-link nav-cv" href="static/assets/files/Han_Yan_CV.pdf" target="_blank" rel="noopener noreferrer">
-                            CV <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
-                        </a>
-                    </li>
-                </ul>
+                <ul id="navbar-items" class="navbar-nav ms-auto my-3 my-lg-0"></ul>
             </div>
         </div>
     </nav>
 
     <main id="main-content">
-        <section class="top-section" aria-labelledby="hero-name" style="background-image: url('static/assets/img/background.jpg');">
+        <section class="top-section" id="top-section" aria-labelledby="hero-name">
             <div class="top-section-content">
                 <div class="container px-4 px-lg-5">
                     <div class="row align-items-center g-5">
                         <div class="col-lg-8">
-                            <p class="hero-eyebrow">ASTROPHYSICS · GRAVITATIONAL WAVES</p>
-                            <h1 id="hero-name">Han Yan <span class="name-zh">严涵</span></h1>
-                            <p id="hero-role" class="hero-role">Ph.D. Candidate in Astrophysics</p>
-                            <p id="hero-affiliation" class="hero-affiliation">Department of Astronomy &amp; KIAA, Peking University</p>
-                            <p id="hero-summary" class="hero-summary">Lunar gravitational-wave detection, source dynamics, and planetary geophysics.</p>
-                            <div class="hero-actions">
-                                <a class="btn btn-cv" href="static/assets/files/Han_Yan_CV.pdf" target="_blank" rel="noopener noreferrer">
-                                    <i class="bi bi-file-earmark-person" aria-hidden="true"></i> Download CV (PDF)
-                                </a>
-                                <a class="btn btn-research" href="#research">
-                                    Explore my research <i class="bi bi-arrow-down" aria-hidden="true"></i>
-                                </a>
-                            </div>
-                            <div class="hero-links" aria-label="Academic profiles and contact">
-                                <a href="mailto:yanhanphy@pku.edu.cn"><i class="bi bi-envelope" aria-hidden="true"></i> Email</a>
-                                <a href="https://scholar.google.com/citations?hl=en&amp;user=nRoKEWYAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-                                <a href="https://orcid.org/0000-0003-1320-5243" target="_blank" rel="me noopener noreferrer">ORCID</a>
-                                <a href="https://github.com/StrelitziaHY" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
+                            <p id="hero-eyebrow" class="hero-eyebrow"></p>
+                            <h1 id="hero-name"></h1>
+                            <p id="hero-role" class="hero-role"></p>
+                            <p id="hero-affiliation" class="hero-affiliation"></p>
+                            <p id="hero-summary" class="hero-summary"></p>
+                            <div class="hero-actions" id="hero-actions"></div>
+                            <div class="hero-links" id="hero-links" aria-label="Academic profiles and contact"></div>
                         </div>
                         <div class="col-lg-4">
                             <div class="user-photo">
-                                <img src="static/assets/img/photo.jpg" alt="Portrait of Han Yan" width="612" height="612" />
+                                <img id="hero-photo" alt="" width="612" height="612" />
                             </div>
                         </div>
                     </div>
@@ -118,61 +97,24 @@
             </div>
         </section>
 
-        <section class="site-section section-light" id="home" aria-labelledby="home-heading">
-            <div class="container px-4 px-lg-5">
-                <header class="section-header">
-                    <h2 id="home-heading"><i class="bi bi-person" aria-hidden="true"></i><span id="home-subtitle">ABOUT</span></h2>
-                </header>
-                <div class="main-body" id="home-md"></div>
-                <noscript><p>Please enable JavaScript to read the biography, research, publications, and talks. The CV remains available from the navigation link.</p></noscript>
-            </div>
-        </section>
-
-        <section class="site-section section-gray" id="research" aria-labelledby="research-heading">
-            <div class="container px-4 px-lg-5">
-                <header class="section-header">
-                    <h2 id="research-heading"><i class="bi bi-diagram-3" aria-hidden="true"></i>RESEARCH</h2>
-                </header>
-                <div class="main-body" id="research-md"></div>
-            </div>
-        </section>
-
-        <section class="site-section section-light" id="publications" aria-labelledby="publications-heading">
-            <div class="container px-4 px-lg-5">
-                <header class="section-header">
-                    <h2 id="publications-heading"><i class="bi bi-file-text" aria-hidden="true"></i>SELECTED PUBLICATIONS</h2>
-                </header>
-                <div class="main-body" id="publications-md"></div>
-            </div>
-        </section>
-
-        <section class="site-section section-gray" id="talks" aria-labelledby="talks-heading">
-            <div class="container px-4 px-lg-5">
-                <header class="section-header">
-                    <h2 id="talks-heading"><i class="bi bi-mic" aria-hidden="true"></i>TALKS</h2>
-                </header>
-                <div class="main-body" id="talks-md"></div>
-            </div>
-        </section>
+        <div id="sections">
+            <noscript>
+                <p class="content-error">Please enable JavaScript to read the biography, research, publications, and talks. The CV remains available at static/assets/files/Han_Yan_CV.pdf.</p>
+            </noscript>
+        </div>
     </main>
 
     <footer class="site-footer text-center">
         <div class="container px-4 px-lg-5">
-            <div id="copyright-text" class="mb-2">&copy; Han Yan 2024–2026. All rights reserved.</div>
-            <div class="footer-links">
-                <a href="https://github.com/StrelitziaHY" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <span aria-hidden="true">·</span>
-                <a href="https://orcid.org/0000-0003-1320-5243" target="_blank" rel="me noopener noreferrer">ORCID</a>
-                <span aria-hidden="true">·</span>
-                <a href="static/assets/files/Han_Yan_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
-            </div>
+            <div id="copyright-text" class="mb-2"></div>
+            <div class="footer-links" id="footer-links"></div>
         </div>
     </footer>
 
     <script src="static/js/bootstrap.bundle.min.js"></script>
     <script src="static/js/marked.min.js"></script>
     <script src="static/js/js-yaml.min.js"></script>
-    <script src="static/js/scripts.js?v=20261221-content"></script>
+    <script src="static/js/scripts.js?v=20261221-config"></script>
 </body>
 
 </html>

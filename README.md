@@ -2,25 +2,42 @@
 
 A static academic website hosted with GitHub Pages. The project uses Bootstrap, Marked, and js-yaml; no build step is required.
 
-The original structure follows the template at <https://github.com/senli1073/academic-homepage-template>.
+The content-driven structure follows <https://github.com/senli1073/academic-homepage-template>: `index.html` is an empty page skeleton, while JavaScript fills it from `contents/config.yml` and the section Markdown files.
 
 ## File guide
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Navigation, hero, section containers, metadata, and footer |
-| `contents/config.yml` | Site title, hero text, and copyright |
+| `contents/config.yml` | Site title, navigation, complete hero, academic links, section headings, CV path, and footer |
 | `contents/home.md` | Biography, education, research experience, and contact |
 | `contents/research.md` | Three research themes |
 | `contents/publications.md` | Selected publications only; links to external complete profiles |
 | `contents/talks.md` | Invited and contributed talks |
+| `index.html` | Empty HTML containers, static assets, and search/social metadata; normally no need to edit |
 | `static/css/main.css` | Custom appearance and responsive layout |
 | `static/css/styles.css` | Bootstrap framework; normally no need to edit |
-| `static/js/scripts.js` | Loads the YAML configuration and Markdown sections |
+| `static/js/scripts.js` | Reads YAML and Markdown, then builds the existing page layout |
 | `static/assets/files/Han_Yan_CV.pdf` | Public PDF curriculum vitae |
 | `static/assets/img/` | Portrait, background, and optional publication figures |
 
 ## Common updates
+
+### Change the hero, navigation, or footer
+
+Edit `contents/config.yml`, not `index.html`.
+
+For example, the role, affiliation, and research summary are here:
+
+```yaml
+hero:
+  role: Ph.D. Candidate in Astrophysics
+  affiliation: Department of Astronomy & KIAA, Peking University
+  summary: Lunar gravitational-wave detection, source dynamics, and planetary geophysics.
+```
+
+The same `hero` block contains the portrait and background paths, academic-profile links, and button labels. The `sections` list controls the section order, headings, icons, background classes, and navigation labels. The `cv` block provides one shared PDF path for the navigation, hero button, and footer.
+
+The two fields `hero.name` and `footer.copyright` support small HTML fragments. Other ordinary labels are inserted as plain text.
 
 ### Update the biography, research, or talks
 
@@ -47,11 +64,11 @@ No empty figure placeholder is shown when a publication has no image.
 
 ### Replace the CV
 
-Replace `static/assets/files/Han_Yan_CV.pdf` with the new PDF while keeping the same filename. The navigation, hero button, and footer all use this stable path. There is deliberately no HTML version of the CV.
+Replace `static/assets/files/Han_Yan_CV.pdf` with the new PDF while keeping the same filename. The navigation, hero button, and footer all use the shared path in `contents/config.yml`. There is deliberately no HTML version of the CV.
 
-### Change the hero or site title
+### Advanced metadata
 
-Edit `contents/config.yml`. The portrait and background are referenced in `index.html`; replace the corresponding files in `static/assets/img/` or update their paths there.
+Search, Open Graph, and structured Person metadata remain static in the `<head>` of `index.html`, following the reference template's approach. This lets crawlers read them without executing JavaScript. If the name, role, research topics, or profile URLs change substantially, update that metadata as well. No other routine page edit requires changing `index.html`.
 
 ## Local preview
 
@@ -72,6 +89,8 @@ Commit and push changes to the `main` branch. GitHub Pages serves the repository
 Before publishing, check:
 
 - The site loads without browser console errors.
+- The hero, navigation, section headings, and footer match `contents/config.yml`.
 - The CV link opens the latest PDF.
 - Selected-publication and talk links are correct.
+- Research links scroll to the intended selected publication.
 - The layout remains usable at both desktop and mobile widths.

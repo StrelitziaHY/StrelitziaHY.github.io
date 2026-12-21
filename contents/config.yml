@@ -1,9 +1,75 @@
-# Site-wide text. HTML is supported in values.
+# All day-to-day page content is edited here and in the Markdown files.
+# The HTML in hero.name and footer.copyright is intentional.
 title: Han Yan | Astrophysics
 page-top-title: Han Yan
-hero-name: 'Han Yan <span class="name-zh">严涵</span>'
-hero-role: Ph.D. Candidate in Astrophysics
-hero-affiliation: Department of Astronomy & KIAA, Peking University
-# hero-summary: Lunar gravitational-wave detection, source dynamics, and planetary geophysics.
-home-subtitle: ABOUT
-copyright-text: '&copy; Han Yan 2024–2026. All rights reserved.'
+
+cv:
+  path: static/assets/files/Han_Yan_CV.pdf
+  nav-label: CV
+  button-label: Download CV (PDF)
+  footer-label: CV (PDF)
+
+hero:
+  eyebrow: ASTROPHYSICS · GRAVITATIONAL WAVES
+  name: 'Han Yan <span class="name-zh">严涵</span>'
+  role: Ph.D. Candidate in Astrophysics
+  affiliation: Department of Astronomy & KIAA, Peking University
+  # summary: Lunar gravitational-wave detection, source dynamics, and planetary geophysics.
+  background: static/assets/img/background.jpg
+  photo: static/assets/img/photo.jpg
+  photo-alt: Portrait of Han Yan
+  research-button-label: Explore my research
+  research-button-href: '#research'
+  academic-links:
+    - label: Email
+      href: mailto:yanhanphy@pku.edu.cn
+      icon: bi-envelope
+    - label: Google Scholar
+      href: https://scholar.google.com/citations?hl=en&user=nRoKEWYAAAAJ
+      external: true
+    - label: ORCID
+      href: https://orcid.org/0000-0003-1320-5243
+      external: true
+      rel: me noopener noreferrer
+    - label: GitHub
+      href: https://github.com/StrelitziaHY
+      external: true
+
+# Set nav and href only for sections that should appear in the navigation.
+# style controls the existing alternating section background classes.
+sections:
+  - id: home
+    nav: HOME
+    href: '#page-top'
+    title: ABOUT
+    icon: bi-person
+    style: section-light
+  - id: research
+    nav: RESEARCH
+    title: RESEARCH
+    icon: bi-diagram-3
+    style: section-gray
+  - id: publications
+    nav: PUBLICATIONS
+    title: SELECTED PUBLICATIONS
+    icon: bi-file-text
+    style: section-light
+  - id: talks
+    nav: TALKS
+    title: TALKS
+    icon: bi-mic
+    style: section-gray
+
+footer:
+  copyright: '&copy; Han Yan 2024–2026. All rights reserved.'
+  links:
+    - label: GitHub
+      href: https://github.com/StrelitziaHY
+      external: true
+    - label: ORCID
+      href: https://orcid.org/0000-0003-1320-5243
+      external: true
+      rel: me noopener noreferrer
+    - label: CV (PDF)
+      cv: true
+      external: true
