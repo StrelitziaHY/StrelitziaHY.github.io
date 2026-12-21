@@ -1,7 +1,8 @@
 /* Site-specific styles. Bootstrap itself lives in styles.css. */
 :root {
-    --accent: #3948d2;
-    --accent-dark: #263b80;
+    --accent: #3b9fc3;
+    --accent-dark: #287b9b;
+    --accent-soft: #eaf6fa;
     --ink: #202634;
     --muted: #626b7a;
     --line: #dfe3ec;
@@ -94,7 +95,7 @@ button:focus-visible {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(16, 25, 48, 0.88), rgba(16, 25, 48, 0.62));
+    background: linear-gradient(90deg, rgba(14, 36, 50, 0.52), rgba(14, 36, 50, 0.22));
 }
 
 .top-section-content {
@@ -104,7 +105,7 @@ button:focus-visible {
 
 .hero-eyebrow {
     margin-bottom: 1rem;
-    color: #d9e1ff;
+    color: #e0f3f8;
     font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 0.16em;
@@ -167,8 +168,8 @@ button:focus-visible {
 
 .btn-cv:hover {
     color: var(--accent-dark);
-    background: #edf1ff;
-    border-color: #edf1ff;
+    background: var(--accent-soft);
+    border-color: var(--accent-soft);
 }
 
 .btn-research {
@@ -365,7 +366,7 @@ button:focus-visible {
 .badge-label {
     padding: 0.2rem 0.55rem;
     color: var(--accent-dark);
-    background: #edf0ff;
+    background: var(--accent-soft);
     border-radius: 10rem;
     font-size: 0.75rem;
     font-weight: 700;
@@ -450,7 +451,7 @@ button:focus-visible {
 .talk-item {
     padding: 1.25rem 1.4rem;
     background: var(--paper);
-    border-left: 3px solid #aeb9e8;
+    border-left: 3px solid #9ed3e4;
 }
 
 .talk-item h3 {
@@ -472,8 +473,9 @@ button:focus-visible {
 
 .site-footer {
     padding: 2.5rem 0;
-    color: rgba(255, 255, 255, 0.78);
-    background: var(--accent-dark);
+    color: #506974;
+    background: var(--accent-soft);
+    border-top: 1px solid #d4e9f0;
     font-size: 0.9rem;
 }
 
@@ -484,7 +486,7 @@ button:focus-visible {
 }
 
 .site-footer a {
-    color: #fff;
+    color: var(--accent-dark);
     text-decoration: none;
 }
 
