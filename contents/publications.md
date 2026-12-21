@@ -2,7 +2,7 @@
 
 <div class="publication-list">
     <article class="publication-item" id="pub-lunar-tomography">
-        <img class="publication-image" src="static/assets/img/publications/tomography.jpg" alt="GW tomography">
+        <img class="publication-image" src="static/assets/img/tomography.jpg" alt="GW tomography">
         <div class="publication-badges">
             <span class="badge-label">REPRESENTATIVE WORK</span>
             <span class="badge-label">FIRST AUTHOR</span>
