@@ -422,7 +422,7 @@ button:focus-visible {
 .publication-image {
     display: block;
     width: 100%;
-    max-width: 40rem;
+    max-width: 32rem;
     height: auto;
     margin: 0 auto 1.25rem;
     border: 1px solid #aeb9c8;
